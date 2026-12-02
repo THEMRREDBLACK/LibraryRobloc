@@ -8,10 +8,13 @@ local Players = game:GetService("Players")
 local Player = Players.LocalPlayer
 local PlayerMouse = Player:GetMouse()
 
-["Color Hub 1"] = ColorSequence.new({
-	ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)),
-	ColorSequenceKeypoint.new(1, Color3.fromRGB(200, 0, 0))
-}),
+local redzlib = {
+	Themes = {
+		Darker = {
+			["Color Hub 1"] = ColorSequence.new({
+				ColorSequenceKeypoint.new(0.00, Color3.fromRGB(0, 0, 0)),
+				ColorSequenceKeypoint.new(1.00, Color3.fromRGB(0, 0, 0))
+			}),
 			["Color Hub 2"] = Color3.fromRGB(92, 0, 00),
 			["Color Stroke"] = Color3.fromRGB(255, 0, 0),
 			["Color Theme"] = Color3.fromRGB(92, 0, 0), -- COR DO TOGGLE LIGADO (VERMELHO)
@@ -1394,28 +1397,15 @@ function redzlib:MakeWindow(Configs)
 	end;LoadFile()
 	
 	local UISizeX, UISizeY = unpack(redzlib.Save.UISize)
-local MainFrame = InsertTheme(Create("ImageButton", ScreenGui, {
-	Size = UDim2.fromOffset(UISizeX, UISizeY),
-	Position = UDim2.new(0.5, -UISizeX/2, 0.5, -UISizeY/2),
-	BackgroundColor3 = Color3.fromRGB(255, 255, 255),
-	BackgroundTransparency = 0.15,
-	Name = "Hub"
-}), "Main")
-
-Make("Gradient", MainFrame, {
-	Rotation = 0
-})
-
-Make("Gradient", MainFrame, {
-	Rotation = 45,
-	Color = ColorSequence.new({
-		ColorSequenceKeypoint.new(0.00, Color3.fromRGB(0, 0, 0)),
-		ColorSequenceKeypoint.new(0.25, Color3.fromRGB(0, 0, 0)),
-		ColorSequenceKeypoint.new(0.55, Color3.fromRGB(70, 0, 0)),
-		ColorSequenceKeypoint.new(1.00, Color3.fromRGB(160, 0, 0))
-	})
-})
-MakeDrag(MainFrame)
+	local MainFrame = InsertTheme(Create("ImageButton", ScreenGui, {
+		Size = UDim2.fromOffset(UISizeX, UISizeY),
+		Position = UDim2.new(0.5, -UISizeX/2, 0.5, -UISizeY/2),
+		BackgroundTransparency = 0.03,
+		Name = "Hub"
+	}), "Main")
+	Make("Gradient", MainFrame, {
+		Rotation = 45
+	})MakeDrag(MainFrame)
 	
 	local MainCorner = Make("Corner", MainFrame)
 	
