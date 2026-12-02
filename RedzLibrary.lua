@@ -1405,9 +1405,11 @@ local MainFrame = InsertTheme(Create("ImageButton", ScreenGui, {
 
 Make("Gradient", MainFrame, {
 	Rotation = 45,
-	Transparency = NumberSequence.new({
-		NumberSequenceKeypoint.new(0.00, 0),
-		NumberSequenceKeypoint.new(1.00, 0)
+	Color = ColorSequence.new({
+		ColorSequenceKeypoint.new(0.00, Color3.fromRGB(0, 0, 0)),
+		ColorSequenceKeypoint.new(0.25, Color3.fromRGB(0, 0, 0)),
+		ColorSequenceKeypoint.new(0.55, Color3.fromRGB(70, 0, 0)),
+		ColorSequenceKeypoint.new(1.00, Color3.fromRGB(160, 0, 0))
 	})
 })
 MakeDrag(MainFrame)
