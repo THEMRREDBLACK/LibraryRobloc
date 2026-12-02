@@ -8,12 +8,10 @@ local Players = game:GetService("Players")
 local Player = Players.LocalPlayer
 local PlayerMouse = Player:GetMouse()
 
-local redzlib = {
-	Themes = {
-		Darker = {
-			["Color Hub 1"] = ColorSequence.new({
-	ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)),
-	ColorSequenceKeypoint.new(1, Color3.fromRGB(160, 0, 0))
+["Color Hub 1"] = ColorSequence.new({
+	ColorSequenceKeypoint.new(0.00, Color3.fromRGB(0, 0, 0)),
+	ColorSequenceKeypoint.new(0.50, Color3.fromRGB(0, 0, 0)),
+	ColorSequenceKeypoint.new(1.00, Color3.fromRGB(160, 0, 0))
 }),
 			["Color Hub 2"] = Color3.fromRGB(92, 0, 00),
 			["Color Stroke"] = Color3.fromRGB(255, 0, 0),
