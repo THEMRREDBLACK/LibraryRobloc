@@ -11,9 +11,10 @@ local PlayerMouse = Player:GetMouse()
 local redzlib = {
 	Themes = {
 		Darker = {
-			["Color Hub 1"] = ColorSequence.new({
+["Color Hub 1"] = ColorSequence.new({
 	ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 0)),
-	ColorSequenceKeypoint.new(1, Color3.fromRGB(200, 0, 0))
+	ColorSequenceKeypoint.new(0.5, Color3.fromRGB(200, 0, 0)),
+	ColorSequenceKeypoint.new(1, Color3.fromRGB(0, 0, 0))
 }),
 			["Color Hub 2"] = Color3.fromRGB(92, 0, 00),
 			["Color Stroke"] = Color3.fromRGB(255, 0, 0),
