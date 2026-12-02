@@ -1395,19 +1395,22 @@ function redzlib:MakeWindow(Configs)
 	end;LoadFile()
 	
 	local UISizeX, UISizeY = unpack(redzlib.Save.UISize)
-	local MainFrame = InsertTheme(Create("ImageButton", ScreenGui, {
-		Size = UDim2.fromOffset(UISizeX, UISizeY),
-		Position = UDim2.new(0.5, -UISizeX/2, 0.5, -UISizeY/2),
-		BackgroundTransparency = 0.0,
-		Name = "Hub"
-	}), "Main")
+local MainFrame = InsertTheme(Create("ImageButton", ScreenGui, {
+	Size = UDim2.fromOffset(UISizeX, UISizeY),
+	Position = UDim2.new(0.5, -UISizeX/2, 0.5, -UISizeY/2),
+	BackgroundColor3 = Color3.fromRGB(255, 255, 255),
+	BackgroundTransparency = 0.25,
+	Name = "Hub"
+}), "Main")
+
 Make("Gradient", MainFrame, {
 	Rotation = 45,
 	Transparency = NumberSequence.new({
-		NumberSequenceKeypoint.new(0, 0.15),
-		NumberSequenceKeypoint.new(1, 0.15)
+		NumberSequenceKeypoint.new(0.00, 0),
+		NumberSequenceKeypoint.new(1.00, 0)
 	})
-})MakeDrag(MainFrame)
+})
+MakeDrag(MainFrame)
 	
 	local MainCorner = Make("Corner", MainFrame)
 	
