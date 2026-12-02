@@ -12,9 +12,9 @@ local redzlib = {
 	Themes = {
 		Darker = {
 ["Color Hub 1"] = ColorSequence.new({
-	ColorSequenceKeypoint.new(0.00, Color3.fromRGB(160, 0, 0)),
-	ColorSequenceKeypoint.new(0.50, Color3.fromRGB(0, 0, 0)),
-	ColorSequenceKeypoint.new(1.00, Color3.fromRGB(160, 0, 0))
+	ColorSequenceKeypoint.new(0.00, Color3.fromRGB(0, 0, 0)),
+	ColorSequenceKeypoint.new(0.50, Color3.fromRGB(160, 0, 0)),
+	ColorSequenceKeypoint.new(1.00, Color3.fromRGB(0, 0, 0))
 }),
 			["Color Hub 2"] = Color3.fromRGB(92, 0, 00),
 			["Color Stroke"] = Color3.fromRGB(255, 0, 0),
@@ -1400,8 +1400,8 @@ function redzlib:MakeWindow(Configs)
 	local UISizeX, UISizeY = unpack(redzlib.Save.UISize)
 	local MainFrame = InsertTheme(Create("ImageButton", ScreenGui, {
 		Size = UDim2.fromOffset(UISizeX, UISizeY),
-		Position = UDim2.new(0.5, -UISizeX/2, 0.5, -UISizeY/2),
-		BackgroundTransparency = 0.03,
+BackgroundColor3 = Color3.fromRGB(255, 255, 255),
+BackgroundTransparency = 0.15,
 		Name = "Hub"
 	}), "Main")
 	Make("Gradient", MainFrame, {
