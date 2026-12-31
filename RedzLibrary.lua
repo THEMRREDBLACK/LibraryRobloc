@@ -10,18 +10,18 @@ local PlayerMouse = Player:GetMouse()
 
 local redzlib = {
 	Themes = {
-		Darker = {
-["Color Hub 1"] = ColorSequence.new({
-	ColorSequenceKeypoint.new(0.00, Color3.fromRGB(0, 0, 0)),
-	ColorSequenceKeypoint.new(0.50, Color3.fromRGB(160, 0, 0)),
-	ColorSequenceKeypoint.new(1.00, Color3.fromRGB(0, 0, 0))
-}),
-			["Color Hub 2"] = Color3.fromRGB(92, 0, 00),
-			["Color Stroke"] = Color3.fromRGB(255, 0, 0),
-			["Color Theme"] = Color3.fromRGB(92, 0, 0), -- COR DO TOGGLE LIGADO (VERMELHO)
-			["Color Text"] = Color3.fromRGB(255, 255, 255),
-			["Color Dark Text"] = Color3.fromRGB(255, 255, 255)  -- COR DA BOLINHA (PRETA)
-		}
+Darker = {
+	["Color Hub 1"] = ColorSequence.new({
+		ColorSequenceKeypoint.new(0.00, Color3.fromRGB(10, 45, 30)),
+		ColorSequenceKeypoint.new(0.50, Color3.fromRGB(150, 25, 35)),
+		ColorSequenceKeypoint.new(1.00, Color3.fromRGB(10, 45, 30))
+	}),
+	["Color Hub 2"] = Color3.fromRGB(18, 55, 38),
+	["Color Stroke"] = Color3.fromRGB(212, 175, 55),
+	["Color Theme"] = Color3.fromRGB(190, 35, 45),
+	["Color Text"] = Color3.fromRGB(255, 255, 255),
+	["Color Dark Text"] = Color3.fromRGB(220, 235, 220)
+}
 	},
 	Info = {
 		Version = "1.1.0"
